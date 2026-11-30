@@ -1,0 +1,15 @@
+pipeline {
+    agent any
+    stages {
+        stage(print) {
+            steps {
+                sh 'echo "good morning" >> output'
+            }
+        }
+        stage("rename") {
+            steps {
+                sh 'mv output input'
+            }
+        }
+    }
+}
