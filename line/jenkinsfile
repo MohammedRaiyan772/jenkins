@@ -8,8 +8,17 @@ pipeline {
         }
         stage("rename") {
             steps {
-                sh 'mv output input'
+                sh 'mv input file2'
             }
         }
+stage(file){
+steps {
+sh 'touch file1'
+}
+steps {
+sh 'echo "this is file" >> file1'
+}
+
+}
     }
 }
