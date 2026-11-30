@@ -1,7 +1,7 @@
 pipeline {
     agent any
     stages {
-        stage(print) {
+        stage("print") {
             steps {
                 sh 'echo "good morning" >> output'
             }
@@ -11,7 +11,7 @@ pipeline {
                 sh 'mv input file2'
             }
         }
-stage(file){
+stage("file"){
 steps {
 sh 'touch file1'
 sh 'echo "this is file" >> file1'
