@@ -3,12 +3,7 @@ pipeline {
     stages {
         stage("print") {
             steps {
-                sh 'echo "good morning" >> output'
-            }
-        }
-        stage("rename") {
-            steps {
-                sh 'mv output file2'
+                sh 'echo "good morning" >> file2'
             }
         }
 stage("file"){
