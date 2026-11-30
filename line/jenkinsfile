@@ -14,8 +14,6 @@ pipeline {
 stage(file){
 steps {
 sh 'touch file1'
-}
-steps {
 sh 'echo "this is file" >> file1'
 }
 
